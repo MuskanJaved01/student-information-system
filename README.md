@@ -3,6 +3,7 @@
 ## Project Description
 Student Information System is a web-based
 application developed to manage student records.
+http://localhost/student-information-system/dashboard.php
 
 ## Technologies Used
 - HTML
